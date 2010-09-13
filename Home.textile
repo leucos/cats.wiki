@@ -38,7 +38,7 @@ bc. $ echo -e "enable cisco\nshow run\n" | cats /dev/ttyUSB2 > mycisco.cfg
 
 * Make an hexdump of serial port :
 
-bc. cats /dev/ttyUSB1  | hexdump -C
+bc. $ cats /dev/ttyUSB1  | hexdump -C
 00000000  2c 30 36 2c 30 39 34 2c  31 38 2c 31 35 2c 32 39  |,06,094,18,15,29|
 00000010  2c 32 38 38 2c 31 31 2a  37 39 0d 0a 24 47 50 47  |,288,11*79..$GPG|
 00000020  53 56 2c 34 2c 33 2c 31  33 2c 32 31 2c 30 36 2c  |SV,4,3,13,21,06,|
