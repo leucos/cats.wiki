@@ -5,13 +5,13 @@ h2. Hu ? cats ?
 cats is a serial port 'cat' utility.
 It has few command line switches :
 
-*Usage : cats [-h] [-g <0-7>] [-b <baud>] [-t] <port>*
+*Usage : cats [-h] [-g __lvl__ ] [-b __baud__ ] [-t] __port__ *
 
 * *h* : shows help
-* *<port>* : serial port __(mandatory)__
-* *b <rate>* : serial baud rate __(default : 9600)__
+* *__port__* : serial port __(mandatory)__
+* *b __rate__* : serial baud rate __(default : 9600)__
 * *t* : write timestamp in front on each line
-* *g <0-7>* : debug level __(default : no debug, see sys/syslog.h for levels)__
+* *g __lvl__* : debug level, between 0 and 7 inclusive __(default : no debug, see sys/syslog.h for levels)__
 
 *Supported baud rates :*
 		50 75 110 134 150 200 300 600 1200 1800
