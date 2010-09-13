@@ -1,4 +1,4 @@
-h1.Welcome to the cats wiki!
+h1. Welcome to the cats wiki!
 
 h2. Hu ? cats ?
 
