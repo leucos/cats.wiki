@@ -5,7 +5,7 @@ h2. Hu ? cats ?
 cats is a serial port 'cat' utility.
 It has few command line switches :
 
-*Usage : cats [-h] [-g __lvl__ ] [-b __baud__ ] [-t] __port__ *
+*Usage :* cats [-h] [-g __lvl__ ] [-b __baud__ ] [-t] __port__
 
 * *h* : shows help
 * *__port__* : serial port __(mandatory)__
