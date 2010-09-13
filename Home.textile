@@ -34,7 +34,7 @@ bc. $ cats -t /dev/ttyUSB1 | grep "GPGSA,A,3"
 
 * Dump the cisco configuration to a file :
 
-bc. $ echo "enable cisco\nshow run\n" | cats /dev/ttyUSB2 > mycisco.cfg
+bc. $ echo -e "enable cisco\nshow run\n" | cats /dev/ttyUSB2 > mycisco.cfg
 
 * Make an hexdump of serial port :
 
