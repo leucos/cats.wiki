@@ -23,7 +23,7 @@ It has few command line switches :
 
 ## Examples
 
-* Show what is received on /dev/ttyUSB0 at 19200 bauds :
+* Show what is received on `/dev/ttyUSB0` at 19200 bauds :
 
 ```
 $ cats -g7 -b19200 /dev/ttyUSB0
