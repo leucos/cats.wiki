@@ -64,6 +64,6 @@ Just a drop a note.
 
 Thanks [@grevaillot](http://github.com/grevaillot) for contribs.
 
-Thanks [@hugokernel](http://identi.ca/hugokernel] for testing on MacOS.
+Thanks [@hugokernel](http://identi.ca/hugokernel) for testing on MacOS.
 
 And thanks [@tofurky](http://github.com/torfuky) for the unique pull request :D
